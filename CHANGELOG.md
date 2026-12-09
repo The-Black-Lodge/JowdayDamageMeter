@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- fix Artemis, Athena, Dionysus, Hades icons not showing up
 
 ## [2.9.16] - 2026-11-25
 
