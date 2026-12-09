@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+## [2.9.17] - 2026-12-09
 - fix Artemis, Athena, Dionysus, Hades icons not showing up
 
 ## [2.9.16] - 2026-11-25
@@ -404,7 +406,8 @@
   - fr translation by Shido
   - pt-BR placeholder
 
-[unreleased]: https://github.com/The-Black-Lodge/JowdayDamageMeter/compare/2.9.16...HEAD
+[unreleased]: https://github.com/The-Black-Lodge/JowdayDamageMeter/compare/2.9.17...HEAD
+[2.9.17]: https://github.com/The-Black-Lodge/JowdayDamageMeter/compare/2.9.16...2.9.17
 [2.9.16]: https://github.com/The-Black-Lodge/JowdayDamageMeter/compare/2.9.15...2.9.16
 [2.9.15]: https://github.com/The-Black-Lodge/JowdayDamageMeter/compare/2.9.14...2.9.15
 [2.9.14]: https://github.com/The-Black-Lodge/JowdayDamageMeter/compare/2.9.13...2.9.14
